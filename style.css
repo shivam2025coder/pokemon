@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+ html, body{
+    height: 100%;
+    width: 100%;
+    background-color: #d59c9c;
+ }
+
+#main{
+    height: 100%;
+    width: 100%;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.card{
+    position:absolute;
+    top:30%;
+    left:45%;
+    transform: translate(-50%,-50%);
+    bottom:-50%;
+    height: 300px;
+    width: 200px;
+    background-color: rgb(219, 238, 9);
+    border-radius: 20px;
+}
+  
+#card1{
+     background-color:aqua;
+     z-index: 4;
+     transform: rotate(-10deg);     
+}
+#card1:hover{
+    transform: rotate(0deg) scale(1.1);
+    transition: all 0.3s ease-in-out;
+    z-index: 5;
+}
+#card2{
+    transform: rotate(-20deg);
+    background-color:rgb(255, 105, 180);
+    z-index: 3;
+}
+#card2:hover{
+    transform: rotate(0deg) scale(1.1);
+    transition: all 0.3s ease-in-out;
+    z-index: 5;
+}
+#card3{
+     transform: rotate(-30deg);
+     z-index: 2;
+    background-color:rgb(173, 255, 47);
+}
+#card3:hover{
+    transform: rotate(0deg) scale(1.1);
+    transition: all 0.3s ease-in-out;
+    z-index: 5;
+}
+#card4{
+    z-index: 1;
+        transform: rotate(-40deg);
+    background-color:rgb(255, 140, 0);
+    
+}
+#card4:hover{
+    transform: rotate(0deg) scale(1.1);
+    transition: all 0.3s ease-in-out;
+    z-index: 5;
+}
+.card img{
+    height: 100%;
+    width: 100%;
+    border-radius: 20px;
+}
